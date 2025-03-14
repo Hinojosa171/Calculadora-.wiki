@@ -36,12 +36,12 @@
 
 | Concepto | Descripción | Ejemplo |
 |----------|------------|---------|
-| **Patrón Registry (Registro de Operaciones)** | Un diccionario central (`operations_registry`) almacena operaciones como funciones. | ```python<br>operations = {<br>    "suma": suma_con_incrementos,<br>    "resta": resta_con_complemento,<br>    "multiplicacion": multiplicacion_con_sumas,<br>    "division": division_con_restas,<br>} ``` |
+| **Patrón Registry (Registro de Operaciones)** | Un diccionario central (`operations_registry`) almacena operaciones como funciones. | ```python operations = {    "suma": suma_con_incrementos,<    "resta": resta_con_complemento,    "multiplicacion": multiplicacion_con_sumas,    "division": division_con_restas,} ``` |
 | **Beneficio del Patrón Registry** | Nuevas operaciones pueden añadirse fácilmente registrando su función en el diccionario. | N/A |
-| **Validación de Entradas** | Se usa una función `validar_entero()` con `try/except` para verificar entradas numéricas. | ```python<br>def validar_entero(valor):<br>    try:<br>        return int(valor)<br>    except ValueError:<br>        print("Error: Ingrese un número entero.")<br>        return None ``` |
+| **Validación de Entradas** | Se usa una función `validar_entero()` con `try/except` para verificar entradas numéricas. | ```python def validar_entero(valor):    try:        return int(valor)    except ValueError:        print("Error: Ingrese un número entero.")        return None ``` |
 | **Algoritmos Alternativos** | Métodos alternativos para realizar operaciones matemáticas sin operadores aritméticos. | N/A |
-| **Suma (con incrementos en un bucle)** | En lugar de `+`, se usa un bucle que incrementa `a` paso a paso. | ```python<br>def suma(a, b):<br>    for _ in range(b):<br>        a += 1  # Alternativa: a = a.__add__(1) o bitwise<br>    return a ``` |
-| **Multiplicación (sumas sucesivas)** | Se usa la suma repetida en lugar del operador `*`. | ```python<br>def multiplicacion(a, b):<br>    resultado = 0<br>    for _ in range(b):<br>        resultado = suma(resultado, a)  # Reutiliza la función de suma<br>    return resultado ``` |
+| **Suma (con incrementos en un bucle)** | En lugar de `+`, se usa un bucle que incrementa `a` paso a paso. | ```python def suma(a, b):    for _ in range(b):        a += 1  # Alternativa: a = a.__add__(1) o bitwise    return a ``` |
+| **Multiplicación (sumas sucesivas)** | Se usa la suma repetida en lugar del operador `*`. | ```python def multiplicacion(a, b):    resultado = 0    for _ in range(b):        resultado = suma(resultado, a)  # Reutiliza la función de suma    return resultado ``` |
 
 
 
