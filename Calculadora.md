@@ -1,4 +1,4 @@
-1. **Requisitos Funcionales y No Funcionales (Actualizados)**
+### 1. **Requisitos Funcionales y No Funcionales (Actualizados)**
 
 | **Tipo**             | **Código** | **Descripción** |
 |----------------------|-----------|----------------|
@@ -8,7 +8,7 @@
 |                    | RF4       | El usuario debe poder salir escribiendo "salir" en la selección de operación. |
 
 
-2. Priorización de Atributos de Calidad
+### 2. Priorización de Atributos de Calidad
 
 | **ATRIBUTO**         | **PRIORIDAD** | **JUSTIFICACIÓN** |
 |----------------------|--------------|--------------------|
@@ -17,7 +17,7 @@
 | Tolerancia a errores | Media       | Errores comunes (ej: entradas no numéricas) deben manejarse sin crashes. |
 | Usabilidad         | Media        | Mensajes en español y flujo claro. |
 
- 3. ASR’s (Requisitos Arquitectónicamente Significativos)
+### 3. ASR’s (Requisitos Arquitectónicamente Significativos)
 
 | **Código** | **Descripción** |
 |-----------|----------------|
@@ -66,7 +66,7 @@
 | `main`  | Versión estable del código. |
 | `feature/nueva_operacion` | Ramas para añadir nuevas operaciones. |
 
-7. Plan de Pruebas Unitarias
+### 7. Plan de Pruebas Unitarias
 
 | **OPERACIÓN**       | **CASO DE PRUEBA**        | **ENTRADA** | **SALIDA ESPERADA**     |
 |---------------------|--------------------------|------------|------------------------|
