@@ -93,6 +93,16 @@ def suma(a, b):
         b = carry << 1  # Acarreo desplazado
     return a
 
+##
+```python
+$ python main.py
+Seleccione operación (suma, resta, multiplicacion, division, salir): suma
+Ingrese primer número: 5
+Ingrese segundo número: 3
+El resultado es: 8
+Seleccione operación (suma, resta, multiplicacion, division, salir): salir
+¡Hasta luego!
+
 
 
 
