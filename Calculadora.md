@@ -87,11 +87,33 @@
 ## Ejemplo de Código para Suma (sin operadores aritméticos)
 ```python
 def suma(a, b):
-    while b != 0:
-        carry = a & b   # Calcula el acarreo
-        a = a ^ b       # Suma sin acarreo
-        b = carry << 1  # Acarreo desplazado
-    return a
+    resultado = [0] * b  # Creamos una lista de tamaño "b"
+    for _ in range(b):
+        resultado.append(1)  # Agregamos "b" unos a la lista
+    return len(resultado) + a  # La longitud de la lista representa la suma
+
+def resta(a, b):
+    resultado = [1] * a  # Creamos una lista de tamaño "a"
+    for _ in range(b):
+        if resultado:  # Si la lista no está vacía
+            resultado.pop()  # Eliminamos un elemento
+    return len(resultado)  # La longitud de la lista representa la resta
+
+def multiplicacion(a, b):
+    resultado = []
+    for _ in range(b):
+        resultado.extend([1] * a)  # Agregamos "a" unos "b" veces
+    return len(resultado)  # La longitud de la lista representa la multiplicación
+
+def division(a, b):
+    if b == 0:
+        print("Error: División entre cero.")
+        return None
+    contador = 0
+    while a >= b:
+        a = resta(a, b)  # Usamos la función de resta definida anteriormente
+        contador += 1
+    return contador
 ---------------------------------------------------------------------------
 $ python main.py
 Seleccione operación (suma, resta, multiplicacion, division, salir): suma
