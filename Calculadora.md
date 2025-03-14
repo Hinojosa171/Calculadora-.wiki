@@ -34,19 +34,18 @@
 | **Escenario 1: Adición de una nueva operación (Ej: Factorial)** | El cliente solicita añadir "factorial". | - Crear un módulo `factorial.py` con la función. <br> - Registrar la operación en el diccionario central. <br> - Sin cambios en el núcleo del programa. |
 | **Escenario 2: Entrada inválida (Ej: "abc" en lugar de número)** | Usuario ingresa texto no numérico. | - Mensaje: "Error: Ingrese un número entero válido." <br> - El programa solicita reingresar el valor. |
 
- 5. Decisiones Arquitectónicas Clave
+ ## 5. Decisiones Arquitectónicas Clave
 
-| **Decisión**                | **Descripción** |
-|-----------------------------|----------------|
-| **Patrón Registry (Registro de Operaciones)** | Un diccionario central (`operations_registry`) almacena operaciones como funciones. |
-| **Ejemplo:** | ```python<br>operations = {<br>    "suma": suma_con_incrementos,<br>    "resta": resta_con_complemento,<br>    "multiplicacion": multiplicacion_con_sumas,<br>    "division": division_con_restas,<br>} ``` |
-| **Beneficio:** | Nuevas operaciones se añaden registrando su función en el diccionario. |
-| **Validación de Entradas** | Función `validar_entero()` que usa `try/except` para verificar entradas numéricas. |
-| **Ejemplo:** | ```python<br>def validar_entero(valor):<br>    try:<br>        return int(valor)<br>    except ValueError:<br>        print("Error: Ingrese un número entero.")<br>        return None ``` |
-| **Algoritmos Alternativos: Suma** | Usar incrementos en un bucle. |
-| **Ejemplo:** | ```python<br>def suma(a, b):<br>    for _ in range(b):<br>        a += 1  # Alternativa: a = a.__add__(1)<br>    return a ``` |
-| **Algoritmos Alternativos: Multiplicación** | Implementar con sumas sucesivas. |
-| **Ejemplo:** | ```python<br>def multiplicacion(a, b):<br>    resultado = 0<br>    for _ in range(b):<br>        resultado = suma(resultado, a)  # Reutiliza la función de suma<br>    return resultado ``` |
+| Concepto | Descripción | Ejemplo |
+|----------|------------|---------|
+| **Patrón Registry (Registro de Operaciones)** | Un diccionario central (`operations_registry`) almacena operaciones como funciones. | ```python<br>operations = {<br>    "suma": suma_con_incrementos,<br>    "resta": resta_con_complemento,<br>    "multiplicacion": multiplicacion_con_sumas,<br>    "division": division_con_restas,<br>} ``` |
+| **Beneficio del Patrón Registry** | Nuevas operaciones pueden añadirse fácilmente registrando su función en el diccionario. | N/A |
+| **Validación de Entradas** | Se usa una función `validar_entero()` con `try/except` para verificar entradas numéricas. | ```python<br>def validar_entero(valor):<br>    try:<br>        return int(valor)<br>    except ValueError:<br>        print("Error: Ingrese un número entero.")<br>        return None ``` |
+| **Algoritmos Alternativos** | Métodos alternativos para realizar operaciones matemáticas sin operadores aritméticos. | N/A |
+| **Suma (con incrementos en un bucle)** | En lugar de `+`, se usa un bucle que incrementa `a` paso a paso. | ```python<br>def suma(a, b):<br>    for _ in range(b):<br>        a += 1  # Alternativa: a = a.__add__(1) o bitwise<br>    return a ``` |
+| **Multiplicación (sumas sucesivas)** | Se usa la suma repetida en lugar del operador `*`. | ```python<br>def multiplicacion(a, b):<br>    resultado = 0<br>    for _ in range(b):<br>        resultado = suma(resultado, a)  # Reutiliza la función de suma<br>    return resultado ``` |
+
+
 
 ### 6. Uso de GitHub
 
