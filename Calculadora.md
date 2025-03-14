@@ -25,14 +25,14 @@
 | ASR2      | Validación estricta de entradas (solo enteros positivos). |
 | ASR3      | Implementación de operaciones con estructuras de control (bucles, recursión) en lugar de operadores aritméticos. |
 
-4. Escenarios de Calidad
+### 4. Escenarios de Calidad
 
 | **Escenario** | **Estímulo** | **Respuesta Esperada** |
 |--------------|------------|----------------------|
 | **Escenario 1: Adición de una nueva operación (Ej: Factorial)** | El cliente solicita añadir "factorial". | - Crear un módulo `factorial.py` con la función. <br> - Registrar la operación en el diccionario central. <br> - Sin cambios en el núcleo del programa. |
 | **Escenario 2: Entrada inválida (Ej: "abc" en lugar de número)** | Usuario ingresa texto no numérico. | - Mensaje: "Error: Ingrese un número entero válido." <br> - El programa solicita reingresar el valor. |
 
- ## 5. Decisiones Arquitectónicas Clave
+### 5. Decisiones Arquitectónicas Clave
 
 | Concepto | Descripción | Ejemplo |
 |----------|------------|---------|
@@ -82,7 +82,7 @@
 | **Flujo Completo** | `Seleccionar: suma` <br> `Primer número: 3` <br> `Segundo número: 4` | `El resultado es: 7` <br> `¿Otra operación? (s/n): s` |
 | **Entrada Inválida** | `Seleccionar: división` <br> `Primer número: 10` <br> `Segundo número: abc` | `Error: Ingrese un número entero.` <br> `Segundo número: 2` <br> `El resultado es: 5` |
 
-## 9. Demostración del Software
+### 9. Demostración del Software
 
 ### Ejemplo de Código para Suma (sin operadores aritméticos)
 ```python
