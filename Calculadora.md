@@ -1,4 +1,4 @@
-# 1. **Requisitos Funcionales y No Funcionales (Actualizados)**
+# 1. **Requisitos Funcionales**
 
 | **Tipo**             | **Código** | **Descripción** |
 |----------------------|-----------|----------------|
