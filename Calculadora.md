@@ -2,28 +2,30 @@
 
 | **Tipo**             | **Código** | **Descripción** |
 |----------------------|-----------|----------------|
-| **Funcionales**     | RF1       | El sistema debe permitir operaciones sin operadores aritméticos (ej: suma con incrementos, resta con complemento a 2). |
-|                    | RF2       | Las operaciones deben implementarse mediante estructuras de datos o algoritmos alternativos (ej: multiplicación con sumas recursivas, división con restas iterativas). |
-|                    | RF3       | Solo se admiten números enteros (no decimales ni negativos). |
-|                    | RF4       | El usuario debe poder salir escribiendo "salir" en la selección de operación. |
-
+| **Funcionales**     | RF1       | El sistema debe realizar las cuatro operaciones aritméticas fundamentales (suma, resta, multiplicación y división ) sin usar los operadores aritméticos tradicionales (+, -, *, /). |
+|                    | RF2       | Las operaciones deben implementarse utilizando estructuras de datos  como listas o bucles. |
+|                    | RF3       | El programa debe recibir los datos de entrada desde la línea de comandos (stdin) y devolver el resultado en la salida estándar (stdout). |
+|                    | RF4       | El usuario debe poder seleccionar entre las operaciones disponibles (suma, resta, multiplicación, división) y salir del programa escribiendo "salir". |
+|                    | RF5       | El programa debe manejar correctamente números negativos y cero. |
+|                    | RF6       | El diseño debe permitir la adición de nuevas operaciones (como factorial, raíz cuadrada, etc.) sin modificar el núcleo existente. |
 
 # 2. Priorización de Atributos de Calidad
 
 | **ATRIBUTO**         | **PRIORIDAD** | **JUSTIFICACIÓN** |
 |----------------------|--------------|--------------------|
-| Escalabilidad       | Alta         | Permite añadir operaciones sin romper funcionalidad existente. |
-| Mantenibilidad      | Alta         | Módulos independientes facilitan actualizaciones. |
-| Tolerancia a errores | Media       | Errores comunes (ej: entradas no numéricas) deben manejarse sin crashes. |
-| Usabilidad         | Media        | Mensajes en español y flujo claro. |
+| Escalabilidad       | Alta         | El sistema debe ser fácilmente extensible para incluir nuevas operaciones. |
+| Mantenibilidad      | Alta         | El código debe estar organizado en módulos separados para facilitar actualizaciones y correcciones. |
+| Tolerancia a errores | Media       | El programa debe manejar entradas inválidas (ej: texto en lugar de números) y errores (ej: división entre cero) sin detenerse. |
+| Usabilidad         | Media        | El programa debe tener un flujo claro y mensajes en español para guiar al usuario. |
 
 # 3. ASR’s (Requisitos Arquitectónicamente Significativos)
 
 | **Código** | **Descripción** |
 |-----------|----------------|
-| ASR1      | Diseño modular basado en registro de operaciones (ej: un diccionario que mapea nombres de operación a funciones). |
-| ASR2      | Validación estricta de entradas (solo enteros positivos). |
-| ASR3      | Implementación de operaciones con estructuras de control (bucles, recursión) en lugar de operadores aritméticos. |
+| ASR1      | Diseño modular basado en un registro de operaciones  (operations_registry) que mapea nombres de operaciones a funciones. |
+| ASR2      | Validación estricta de entradas para garantizar que solo se acepten números enteros. |
+| ASR3      | Implementación de operaciones mediante estructuras de datos  (listas) y algoritmos alternativos. |
+| ASR4      | Manejo de errores para casos límite (ej: división entre cero, entradas negativas). |
 
 # 4. Escenarios de Calidad
 
