@@ -72,17 +72,25 @@
 
 | **OPERACIÓN**       | **CASO DE PRUEBA**        | **ENTRADA** | **SALIDA ESPERADA**     |
 |---------------------|--------------------------|------------|------------------------|
-| **Suma**           | Suma básica               | 3, 5       | 8                      |
-| **Resta**          | Resta con cero            | 5, 0       | 5                      |
-| **Multiplicación** | Multiplicación por 1      | 7, 1       | 7                      |
+| **Suma**           | Suma positiva             | 5, 3       | 8                      |
+| **Suma**           | Suma mixsta               | 5, -9      | -4                     |
+| **Resta**          | Resta positiva            | 10, 5      | 5                      |
+| **Resta**          | Resta negativa            | -4, 5      | -9                     |
+| **Multiplicación** | Multiplicación positiva   | 3, 4       | 12                     |
+| **Multiplicación** | Multiplicación negativa   | -3, 4      | -12                    |
+| **División**       | División positiva         | 10, 2       | 5                     |
 | **División**       | División entre cero       | 5, 0       | Error + Continuar      |
+
 
 # 8. Pruebas Funcionales
 
-| Caso | Entrada | Salida Esperada |
-|------|---------|----------------|
-| **Flujo Completo** | `Seleccionar: suma` <br> `Primer número: 3` <br> `Segundo número: 4` | `El resultado es: 7` <br> `¿Otra operación? (s/n): s` |
-| **Entrada Inválida** | `Seleccionar: división` <br> `Primer número: 10` <br> `Segundo número: abc` | `Error: Ingrese un número entero.` <br> `Segundo número: 2` <br> `El resultado es: 5` |
+`$ python main.py
+Seleccione operación (suma, resta, multiplicacion, division, salir): suma
+Ingrese el primer número: 5
+Ingrese el segundo número: -9
+El resultado es: -4
+Seleccione operación (suma, resta, multiplicacion, division, salir): salir
+¡Hasta luego!`
 
 # 9. Demostración del Software
 
